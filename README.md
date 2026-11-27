@@ -35,6 +35,7 @@
 | [Isaac Lab 无界面训练前检查](roadmap/isaac-lab-headless-preflight.md) | 固定版本、GPU / 容器权限、日志与 checkpoint 证据，再启动短训练（未运行） |
 | [Isaac Lab 运行记录校验器](roadmap/isaac-lab-run-record-validator.md) | Node.js 离线检查 E0–E5 运行记录、退出码与日志证据字段（仅合成样例已验证） |
 | [ManiSkill 首个 episode 复查](roadmap/maniskill-first-episode-record.md) | 先固定任务卡、reset、接口契约与结束语义，再比较策略（未运行） |
+| [MuJoCo 接触与初始状态复查](roadmap/mujoco-contact-initial-state-review.md) | MuJoCo：用模型身份、初态来源、碰撞过滤与导入 contact 日志分层排查（未运行） |
 | [ROS2 + AI 路线](roadmap/ros2-ai-robot-track.md) | 从感知、规划到 ROS2 执行闭环的项目路线 |
 | [中文导读](notes/README.md) | RT-1、RT-2、Open X、OpenVLA、Octo、pi0、SmolVLA、Embodied-R1.5 中文笔记 |
 | [中文短帖索引](content/README.md) | 与实际仓库更新对应的中文短帖 |
@@ -42,6 +43,8 @@
 | [内容选题：闭环智能](content/openvla-pi0-embodied-r1-5-outline.md) | 一篇聚焦具身智能从动作预测走向闭环纠错的大纲 |
 
 ## 更新日志
+
+- 2026-11-27：新增 [MuJoCo 接触与初始状态复查路线](roadmap/mujoco-contact-initial-state-review.md)，以 C0–C5 固定模型身份、初态来源、候选碰撞对、运行时 contact 记录与受限结论；附[中文短帖](content/2026-11-27-mujoco-contact-review.md)。本次仅核验 MuJoCo 一手资料，未安装/运行 MuJoCo、加载模型、执行 `mj_step`、训练策略或控制硬件。
 
 - 2026-11-20：新增 [ManiSkill 首个 episode 复查路线](roadmap/maniskill-first-episode-record.md)，用 E0–E4 固定任务卡、版本/资产、观测与控制模式、reset seed、`terminated`/`truncated` 与结论证据；附[中文短帖](content/2026-11-20-maniskill-first-episode.md)。本次仅核验官方资料，未安装 ManiSkill、运行仿真、训练策略、生成视频或控制硬件。
 
