@@ -112,6 +112,7 @@ Embodied AI
 
 ### 开源项目 / 工具
 
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - 英中双语机器人与具身智能资源指南，涵盖硬件、软件、模型、数据集与评测；适合入门和进阶资料检索，有公开分类清单，非实验复现报告。
 - [LeRobot](https://github.com/huggingface/lerobot)
 - [OpenVLA](https://github.com/openvla/openvla)
 - [Octo](https://github.com/octo-models/octo)
