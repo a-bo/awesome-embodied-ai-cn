@@ -1,0 +1,7 @@
+{
+  "record_id": "robosuite_lift_reset_synthetic_20261204",
+  "source": {"robosuite_ref": "not_installed_synthetic_fixture", "mujoco_version": "not_observed", "python_version": "not_observed"},
+  "contract": {"environment": "Lift", "robots": ["Panda"], "renderer": "none", "use_camera_obs": false},
+  "reset": {"attempted": false, "outcome": "blocked", "stopped_at": "R0", "reason": "synthetic structural fixture; no robosuite or MuJoCo environment was installed or started", "observation_items": [], "action_calls": 0},
+  "claim_boundary": "reset evidence only; no policy, reward, rollout, training, or hardware claim"
+}
