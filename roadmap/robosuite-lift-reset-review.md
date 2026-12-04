@@ -148,6 +148,10 @@ env.close()
 }
 ```
 
+## 离线记录检查
+
+若已经把本机结果导出为 JSON，可用 [robosuite reset 证据记录校验器](robosuite-lift-reset-record-validator.md) 检查任务、机器人、R0–R4 停止节点、观测分支与 `action_calls: 0` 是否自洽。该工具只检查结构，不能代替真实环境日志。
+
 ## 下一步如何升级，而不跳步
 
 1. 首先重复 R0–R4，并显式设置/记录 seed；比较两次 reset 的差异，不能只看窗口截图。
