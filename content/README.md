@@ -4,6 +4,7 @@
 
 | 日期 | 短帖 | 对应实质内容 |
 | --- | --- | --- |
+| 2026-12-09 | [第一条 Habitat PointNav 记录，先别急着问成功率](2026-12-09-habitat-pointnav-reset.md) | [Habitat PointNav 首个 episode 复查路线](../roadmap/habitat-pointnav-reset-metric-review.md) |
 | 2026-12-04 | [先别把“没动”写成一句备注：把 robosuite reset 记录校验起来](2026-12-04-robosuite-reset-record-validator.md) | [robosuite reset 证据记录校验器](../roadmap/robosuite-lift-reset-record-validator.md) |
 | 2026-12-02 | [别先问 reward：robosuite 的第一份证据应该是 reset](2026-12-02-robosuite-lift-reset.md) | [robosuite 首个 Lift reset 复查路线](../roadmap/robosuite-lift-reset-review.md) |
 | 2026-11-27 | [看见“穿模”之前，先问：这是哪个初始状态？](2026-11-27-mujoco-contact-review.md) | [MuJoCo 接触与初始状态复查路线](../roadmap/mujoco-contact-initial-state-review.md) |
