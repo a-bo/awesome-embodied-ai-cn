@@ -44,6 +44,7 @@
 - robosuite
 - LIBERO
 - Isaac Sim / Isaac Lab
+- Habitat-Lab（先看 [PointNav 首个 episode 复查路线](habitat-pointnav-reset-metric-review.md) 固定场景、observation 与 measurement 口径）
 
 建议目标：
 
