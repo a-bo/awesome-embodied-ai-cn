@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { validate } from './validate-reset-record.mjs';
+const base = JSON.parse(readFileSync(new URL('./fixtures/pointnav-reset.synthetic.json', import.meta.url), 'utf8'));
+const check = (mutate, expected) => { const value = structuredClone(base); mutate(value); const errors = validate(value); assert.equal(expected ? errors.includes(expected) : errors.length === 0, true, `${expected || 'valid'}: ${errors.join(',')}`); };
+check(() => {}, null);
+check(x => { x.kind = 'other'; }, 'kind_must_match');
+check(x => { x.record_id = 'Bad-ID'; }, 'record_id_must_be_lower_snake_case');
+check(x => { x.status = 'done'; }, 'status_must_be_blocked_or_observed');
+check(x => { x.source.config_sha256 = 'ABC'; }, 'config_sha256_must_be_lowercase_sha256');
+check(x => { x.runtime.action_calls = 1; }, 'action_calls_must_be_0');
+check(x => { x.runtime.reset_calls = 1; }, 'blocked_record_must_not_claim_observation');
+check(x => { x.claims = ['navigation_success']; }, 'claims_must_be_reset_observation_only');
+check(x => { x.not_claimed = []; }, 'not_claimed_boundary_missing');
+check(x => { x.status = 'observed'; x.runtime.reset_calls = 1; x.observation_summary = [{ key: 'rgb', shape: [64, 64, 3] }]; }, null);
+console.log('10 acceptance tests passed');
