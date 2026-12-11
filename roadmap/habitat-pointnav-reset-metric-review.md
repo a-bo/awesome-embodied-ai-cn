@@ -138,6 +138,10 @@ PointNav Quickstart 展示了 `pointgoal_with_gps_compass` 与 RGB 观测；这�
 
 每一步都要新增运行证据，不能用本路线的 zero-action reset 记录替代。
 
+## 离线记录校验
+
+本路线的可公开 JSON 边界现在可由 [Habitat PointNav reset 证据记录校验器](habitat-pointnav-reset-record-validator.md)检查。它只接受 `blocked` 或一次-reset 的 `observed` 记录，固定 `action_calls: 0`，并强制把 success、SPL、策略质量与 benchmark 放在未声明项中；仅其合成 fixture 已实际运行。
+
 ## 一手资料
 
 - [Habitat-Lab Quickstart](https://aihabitat.org/docs/habitat-lab/quickstart.html)：PointNav、依赖与交互示例。
