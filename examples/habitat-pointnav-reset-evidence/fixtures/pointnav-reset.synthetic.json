@@ -1,0 +1,14 @@
+{
+  "kind": "habitat_pointnav_reset_evidence",
+  "record_id": "habitat_pointnav_reset_synthetic_20261211",
+  "status": "blocked",
+  "source": {
+    "habitat_lab_revision": "synthetic-no-install",
+    "habitat_sim_revision": "synthetic-no-install",
+    "config_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+  },
+  "runtime": { "render_mode": "headless", "reset_calls": 0, "action_calls": 0 },
+  "observation_summary": [],
+  "claims": ["reset_observation_only"],
+  "not_claimed": ["navigation_success", "SPL", "policy_quality", "benchmark_result"]
+}
