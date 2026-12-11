@@ -39,6 +39,7 @@
 | [robosuite 首个 Lift reset 复查](roadmap/robosuite-lift-reset-review.md) | 固定版本、任务、观测契约与零 action 边界，再比较控制器或策略（未运行） |
 | [robosuite reset 证据记录校验器](roadmap/robosuite-lift-reset-record-validator.md) | Node.js 离线检查 Lift/Panda、R0–R4、观测分支与 action_calls=0（仅合成样例已验证） |
 | [Habitat PointNav 首个 episode 复查](roadmap/habitat-pointnav-reset-metric-review.md) | 先固定场景、传感器、reset 观测与 metric 口径，再解释导航结果（未运行） |
+| [Habitat PointNav reset 证据记录校验器](roadmap/habitat-pointnav-reset-record-validator.md) | Node.js 离线检查 zero-action reset 记录的来源、状态与结论边界（仅合成样例已验证） |
 | [ROS2 + AI 路线](roadmap/ros2-ai-robot-track.md) | 从感知、规划到 ROS2 执行闭环的项目路线 |
 | [中文导读](notes/README.md) | RT-1、RT-2、Open X、OpenVLA、Octo、pi0、SmolVLA、Embodied-R1.5 中文笔记 |
 | [中文短帖索引](content/README.md) | 与实际仓库更新对应的中文短帖 |
@@ -46,6 +47,9 @@
 | [内容选题：闭环智能](content/openvla-pi0-embodied-r1-5-outline.md) | 一篇聚焦具身智能从动作预测走向闭环纠错的大纲 |
 
 ## 更新日志
+
+- 2026-12-11：新增 [Habitat PointNav reset 证据记录校验器](roadmap/habitat-pointnav-reset-record-validator.md)，以完全合成的 blocked/R0 fixture 与 10 个 Node.js 测试检查来源、配置哈希、一次 reset/零 action 分支及 metric 结论边界；附[中文短帖](content/2026-12-11-habitat-reset-record-validator.md)。本次只运行离线 JSON 校验与合成测试，未安装/运行 Habitat-Sim/Habitat-Lab、下载数据、执行 `reset()`/`step()`、评测或训练。
+
 
 - 2026-12-09：新增 [Habitat PointNav 首个 episode 复查路线](roadmap/habitat-pointnav-reset-metric-review.md)，以 R0–R5 固定版本/配置、场景与 episode、传感器、一次 reset 的观测摘要和 measurement 口径；附[中文短帖](content/2026-12-09-habitat-pointnav-reset.md)。本次仅核验 Habitat 一手资料，未安装 Habitat-Sim/Habitat-Lab、下载数据、执行 `reset()`/`step()`、训练或评测。
 
